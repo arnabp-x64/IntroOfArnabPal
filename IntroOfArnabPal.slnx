@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="IntroOfArnabPal/IntroOfArnabPal.vcxproj" Id="95e8d0be-a09c-4a84-99e0-c24bc669ee9e" />
+</Solution>

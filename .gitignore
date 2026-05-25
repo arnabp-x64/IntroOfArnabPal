@@ -1,0 +1,47 @@
+# ==========================================
+# Visual Studio Hidden Folders & Cache
+# ==========================================
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ==========================================
+# Build Outputs (Compiled Binaries & Objects)
+# ==========================================
+# Excludes the output directories for x64 and x86 builds
+/[Xx]64/
+/[Xx]86/
+/**/[Xx]64/
+/**/[Xx]86/
+[Dd]ebug/
+[Rr]elease/
+
+# Specific compiler/linker artifacts
+*.obj
+*.ilk
+*.pdb
+*.tlog
+*.idb
+*.exe
+*.recipe
+*.log
+
+# Precompiled Header Cache (The massive 130MB+ files)
+*.ipch
+
+# ==========================================
+# Visual Studio Module and C++20 Cache
+# ==========================================
+*.ifc
+*.ifc.dt.*
+*.module.json
+*.command
+
+# ==========================================
+# Miscellaneous / OS Specific Junk
+# ==========================================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
